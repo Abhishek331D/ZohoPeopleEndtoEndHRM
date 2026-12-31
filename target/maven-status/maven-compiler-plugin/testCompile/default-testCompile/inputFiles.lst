@@ -1,0 +1,12 @@
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Zoho\ApplicationTestCases\TC01__LoginWithValidCred.java
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Zoho\ApplicationTestCases\TC03__LoginWithValidAndLogout.java
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Zoho\ApplicationTestCases\TC05__SearchEmployeeNameOrIDAndVeriyi.java
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Zoho\ApplicationTestCases\TC07__DeleteEmployeeRecord.java
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Zoho\ApplicationTestCases\TC02__LoginWithInValidCred.java
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Zoho\ApplicationTestCases\TC04__LoginAndAddEmployee.java
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Zoho\ApplicationTestCases\TC08__LoginAsEmpToApplyLeave.java
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Zoho\ApplicationTestCases\TC09__LoginAsAdminToApprovalsOrRejectLeave.java
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Utility\BaseTest.java
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Utility\RetryLogic.java
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Utility\ListenerLogic.java
+C:\selenium\ZohoPeopleEndtoEndHRM\src\test\java\Zoho\ApplicationTestCases\TC06__EditEmployeeDetails.java
